@@ -17,3 +17,4 @@
 10109	IGNORE	Informativo de app estatico sem sessao
 10027	IGNORE	Comentario em portugues no codigo publico
 10031	IGNORE	Atributo controlavel: a demo nao le a query nem usa innerHTML, texto sempre por textContent
+10024	IGNORE	Query da demo so com data, rodovia, sentidos e tag sim ou nao; sem placa, sem dado pessoal, estado compartilhavel por desenho
