@@ -60,9 +60,9 @@ def main() -> int:
             pagina.set_viewport_size({"width": largura, "height": 900})
             pagina.goto(url)
             pagina.wait_for_function(
-                "() => document.getElementById('vencimento').textContent !== '-'",
-                timeout=10000,
-            )
+            "() => document.getElementById('vencimento').textContent !== '-'",
+            timeout=10000,
+        )
             medidas = pagina.evaluate(
                 """() => ({
                   rolagemHorizontal: document.documentElement.scrollWidth
@@ -83,9 +83,9 @@ def main() -> int:
             pagina.set_viewport_size({"width": largura, "height": altura})
             pagina.goto(url)
             pagina.wait_for_function(
-                "() => document.getElementById('vencimento').textContent !== '-'",
-                timeout=10000,
-            )
+            "() => document.getElementById('vencimento').textContent !== '-'",
+            timeout=10000,
+        )
             captura = destino / f"{nome}.png"
             pagina.screenshot(path=str(captura), full_page=True)
             baseline = baselines / f"{nome}.png"
@@ -117,9 +117,9 @@ def main() -> int:
         pagina.set_viewport_size({"width": 390, "height": 844})
         pagina.goto(url)
         pagina.wait_for_function(
-                "() => document.getElementById('vencimento').textContent !== '-'",
-                timeout=10000,
-            )
+            "() => document.getElementById('vencimento').textContent !== '-'",
+            timeout=10000,
+        )
         estados = pagina.evaluate(
             "() => ({carregandoOculto: document.getElementById('carregando').hidden,"
             " ocupado: document.querySelector('.resultado').getAttribute('aria-busy')})"
