@@ -1,0 +1,18 @@
+name: Erro de valor de referência ou de regra
+description: Resultado divergente da norma da free flow e do prazo ou defeito da API
+title: "[erro] "
+labels: [bug]
+body:
+  - type: textarea
+    id: caso
+    attributes:
+      label: Caso concreto
+      description: Regime, passagem, passagem, data da passagem e valor base. Sem dado pessoal nem CNPJ.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Resultado esperado e fonte
+    validations:
+      required: true

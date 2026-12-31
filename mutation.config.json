@@ -1,0 +1,35 @@
+{
+  "break": 100,
+  "mutantes": [
+    {
+      "nome": "prazo-menor",
+      "arquivo": "src/pedagio_sem_cabine_api/core/prazo.py",
+      "de": "PRAZO_DIAS = 30",
+      "para": "PRAZO_DIAS = 15"
+    },
+    {
+      "nome": "multa-menor",
+      "arquivo": "src/pedagio_sem_cabine_api/core/prazo.py",
+      "de": "MULTA_CENTAVOS = 19523",
+      "para": "MULTA_CENTAVOS = 10000"
+    },
+    {
+      "nome": "valor-menor",
+      "arquivo": "src/pedagio_sem_cabine_api/core/prazo.py",
+      "de": "VALOR_ANCHIETA_IMIGRANTES_CENTAVOS = 2030",
+      "para": "VALOR_ANCHIETA_IMIGRANTES_CENTAVOS = 1030"
+    },
+    {
+      "nome": "tag-com-vencimento",
+      "arquivo": "src/pedagio_sem_cabine_api/core/prazo.py",
+      "de": "situacao = \"cobrado-na-tag\"",
+      "para": "situacao = \"dentro-do-prazo\""
+    },
+    {
+      "nome": "outra-com-valor-inventado",
+      "arquivo": "src/pedagio_sem_cabine_api/core/prazo.py",
+      "de": "if entrada.rodovia == \"outra-free-flow\":\n        avisos.append(",
+      "para": "if entrada.rodovia == \"outra-free-flow\":\n        valor_centavos = 9999\n        avisos.append("
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "regra": {
+    "prazo_dias": 30,
+    "multa_centavos": 19523,
+    "multa_pontos": 5,
+    "valor_anchieta_imigrantes_centavos": 2030,
+    "free_flow_desde": "2026-12-01"
+  },
+  "metodologia_resumo": "Vencimento é a data da passagem mais 30 dias corridos para quem não tem tag em rodovia free flow. Valor de referência só onde a fonte publica: Sistema Anchieta-Imigrantes, R$ 20,30 por sentido desde 01/12/2026. Outra rodovia devolve valor null com aviso, nunca zero inventado. Sem placa e sem consulta a base de terceiro.",
+  "fontes": [
+    {
+      "id": "anchieta-imigrantes-free-flow-2026-12-20",
+      "nome": "Cobertura do free flow no Sistema Anchieta-Imigrantes",
+      "assunto": "Início em 01/12/2026, R$ 20,30 por sentido, 30 dias sem tag, multa de R$ 195,23 e cinco pontos",
+      "fonte": "Cobertura de 20/12/2026 com dados das concessionárias, registrada na análise de mercado de 24/12/2026",
+      "data_fonte": "2026-12-20",
+      "data_conferencia": "2026-12-31"
+    }
+  ],
+  "atualizado_em": "2026-12-31",
+  "versao_dados": "2026.12.31"
+}

@@ -1,0 +1,9 @@
+{
+  "situacao": "dentro-do-prazo",
+  "vencimento": "2027-01-25",
+  "dias_restantes": 25,
+  "valor_referencia_centavos": 4060,
+  "multa_centavos": 19523,
+  "multa_pontos": 5,
+  "versao_dados": "2026.12.31"
+}

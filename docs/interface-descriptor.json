@@ -1,0 +1,23 @@
+{
+  "projeto": "pedagio-sem-cabine-api",
+  "tipo_interface": "consulta-rodoviário-conferência",
+  "arquetipo": "placa-pautada-com-carimbo-de-vigência",
+  "layout": "cabeçalho-editorial-linha-do-tempo-placa-esquerda-resposta-carimbada-direita",
+  "paleta": [
+    "#f7f5ee",
+    "#fffdf6",
+    "#23202a",
+    "#b3261e",
+    "#14532d",
+    "#d8cdb4"
+  ],
+  "tipografia": "serifada-sistema-título-sans-sistema-texto-mono-número",
+  "movimento": "carimbo-de-vigência-e-transição-de-estado-com-movimento-reduzido",
+  "objeto_assinatura": "carimbo-vermelho-de-vigência-sobre-placa-pautada",
+  "anti_referencias": [
+    "dashboard-genérico",
+    "gradiente-roxo-molde-ia",
+    "cartao-branco-flutuante",
+    "talao-de-caixa-com-regua"
+  ]
+}
