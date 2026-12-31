@@ -106,7 +106,8 @@ def consultar(entrada: Entrada, hoje: date | None = None) -> dict[str, Any]:
         )
         valor_centavos = (
             VALOR_ANCHIETA_IMIGRANTES_CENTAVOS * entrada.sentidos
-            if entrada.rodovia == "anchieta-imigrantes" else None
+            if entrada.rodovia == "anchieta-imigrantes"
+            else None
         )
         vencimento_saida = None
         dias_saida = None
@@ -124,7 +125,8 @@ def consultar(entrada: Entrada, hoje: date | None = None) -> dict[str, Any]:
         )
         valor_centavos = (
             VALOR_ANCHIETA_IMIGRANTES_CENTAVOS * entrada.sentidos
-            if entrada.rodovia == "anchieta-imigrantes" else None
+            if entrada.rodovia == "anchieta-imigrantes"
+            else None
         )
         vencimento_saida = vencimento.isoformat()
         dias_saida = dias_restantes
@@ -153,13 +155,15 @@ def consultar(entrada: Entrada, hoje: date | None = None) -> dict[str, Any]:
         for dias_antes in (7, 1, 0):
             quando = vencimento - timedelta(days=dias_antes)
             if quando >= referencia:
-                lembretes.append({
-                    "data": quando.isoformat(),
-                    "texto": (
-                        f"Pedágio free flow vence em {vencimento.isoformat()}: "
-                        "pague pelo canal oficial da concessionária."
-                    ),
-                })
+                lembretes.append(
+                    {
+                        "data": quando.isoformat(),
+                        "texto": (
+                            f"Pedágio free flow vence em {vencimento.isoformat()}: "
+                            "pague pelo canal oficial da concessionária."
+                        ),
+                    }
+                )
 
     return {
         "rodovia": entrada.rodovia,

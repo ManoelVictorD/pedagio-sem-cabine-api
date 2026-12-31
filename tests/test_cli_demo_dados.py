@@ -78,9 +78,7 @@ def test_dados_frescor_e_config(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_dados_invalidos_reprovam(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    (tmp_path / "regra-pedagio.json").write_text(
-        '{"regra": {"prazo_dias": 9}}', encoding="utf-8"
-    )
+    (tmp_path / "regra-pedagio.json").write_text('{"regra": {"prazo_dias": 9}}', encoding="utf-8")
     monkeypatch.setenv("PEDAGIO_DADOS", str(tmp_path))
     with pytest.raises(ValueError):
         modulo_dados.carregar_regra()
