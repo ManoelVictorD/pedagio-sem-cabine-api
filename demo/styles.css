@@ -70,11 +70,11 @@ body {
   display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-3);
   align-items: start; padding: var(--esp-4) 0;
 }
-.placa, .resultado {
+.painel, .resultado {
   background: #fffdf6; border: 1.5px solid var(--linha);
   border-radius: var(--raio); padding: var(--esp-4);
 }
-.placa { border-top: 8px solid var(--placa); }
+.painel { border-top: 8px solid var(--placa); }
 .resultado { border-top: 8px solid var(--faixa); }
 h2 { font-family: var(--fonte-titulo); text-transform: uppercase; margin-top: 0; }
 .atalhos { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin-bottom: var(--esp-3); }
