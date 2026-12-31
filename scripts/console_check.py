@@ -35,7 +35,10 @@ def main() -> int:
         pagina.on("console", lambda msg: erros.append(msg.text) if msg.type == "error" else None)
         pagina.on("pageerror", lambda exc: erros.append(str(exc)))
         pagina.goto(url)
-        pagina.wait_for_timeout(300)
+        pagina.wait_for_function(
+            "() => document.getElementById('vencimento').textContent !== '-'",
+            timeout=10000,
+        )
 
         # estado carregando: presente no HTML, some após o primeiro cálculo
         carregando = pagina.evaluate(
